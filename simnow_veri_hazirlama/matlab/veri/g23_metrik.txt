@@ -1,0 +1,5 @@
+Toplam süre (sn)
+El kontrolcüsü clutch (adet)
+Tüm aletler açısal yol (rad)
+Master çalışma alanı (mm)
+Sol el hareket payı (%)

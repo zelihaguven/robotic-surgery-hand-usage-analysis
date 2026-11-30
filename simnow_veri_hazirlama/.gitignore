@@ -1,0 +1,9 @@
+*.webm
+*.mov
+*.mp4
+*.xlsx
+islenmis/video/
+islenmis/video_bazli/
+_onizleme/
+.DS_Store
+__pycache__/

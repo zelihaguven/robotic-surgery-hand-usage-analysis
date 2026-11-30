@@ -1,0 +1,13 @@
+# SimNow 2 veri hazırlama (simnow_veri_hazirlama/); ayrıca sistemde ffmpeg ve ffprobe gerekir
+numpy
+pandas
+openpyxl
+opencv-python
+ocrmac; sys_platform == "darwin"   # yalnızca macOS (Apple Vision OCR)
+
+# SimSurgSkill 2021 yeniden üretimi (simsurgskill/); Kaggle'da torch 2.11.0 ve torchvision 0.26.0 ile çalıştırıldı
+torch
+torchvision
+pycocotools
+requests
+matplotlib

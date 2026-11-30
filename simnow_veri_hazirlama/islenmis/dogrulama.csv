@@ -1,0 +1,25 @@
+﻿dosya,egzersiz,xlsx_sutunu,ekran_metrigi,xlsx,ocr,esit
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Total Time (saniye),toplam_sure_sn,243.0,223.0,False
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Master Workspace Range (mm),Master workspace range (mm),12.5,12.5,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Hand Controller Clutch (count),Hand controller clutch (adet),4.0,4.0,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Endoscope Clutch (count),Endoscope clutch (adet),83.0,83.0,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Left Hand Controller Movement (%),Left hand controller movement (%),49.7,49.7,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Right Hand Controller Movement (%),Right hand controller movement (%),50.3,50.3,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Endoscope Angular Path (radyan),All instruments - Angular Path (rad),202.2,202.2,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Endoscope Path Length (metre),All instruments - Path length (m),9.1,9.1,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Endoscope Duration (saniye),All instruments - Duration (sn),5.0,5.0,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Excessive Force (count),Excessive force,0.0,0.0,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Endoscope Collisions (count),Endoscope collisions,0.0,0.0,True
+12_Kamera_Kontrolu_Three_Arm_Relocation_p1001_1.webm,Three Arm Relocation,Incorrect Pedal Presses (count),Incorrect pedal presses,0.0,0.0,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Total Time (saniye),toplam_sure_sn,300.0,300.0,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Score (puan),puan,100.0,100.0,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Safety Score (puan),guvenlik_puani,100.0,100.0,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Master Workspace Range (mm),Master workspace range (mm),16.9,16.9,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Hand Controller Clutch (count),Hand controller clutch (adet),45.0,45.0,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Endoscope Clutch (count),Endoscope clutch (adet),89.0,89.0,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Left Hand Controller Movement (%),Left hand controller movement (%),44.7,44.7,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Right Hand Controller Movement (%),Right hand controller movement (%),55.3,55.3,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,All Instruments Angular Path (radyan),All instruments - Angular Path (rad),204.3,204.3,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,All Instruments Path Length (metre),All instruments - Path length (m),7.5,7.5,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Excessive Force (count),Excessive force,0.0,0.0,True
+19_Dort_Kol_Kontrolu_Four_Arm_Relocation_p1001_1.webm,Four Arm Relocation,Out of View Tool Motion (count),Out of view tool motion,0.0,0.0,True

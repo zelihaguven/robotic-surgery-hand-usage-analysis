@@ -1,0 +1,14 @@
+3 Temel Sistem Kontrolu: Pick and Place
+6 Kavrama: Introduction
+7 Kavrama: Repositioning
+8 Kavrama: Two Arm Relocation
+9 Kavrama: Clutching
+10 Kamera Kontrolu: Introduction
+11 Kamera Kontrolu: Repositioning
+12 Kamera Kontrolu: Three Arm Relocation
+13 Kamera Kontrolu: Camera Control
+14 Enerji: Energy Application
+15 Enerji: Activation Pedals
+16 Enerji: Energy
+19 Dort Kol Kontrolu: Four Arm Relocation
+23 Igne ve Sutur: Surgeon's Knots
