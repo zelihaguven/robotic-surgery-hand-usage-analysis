@@ -22,7 +22,7 @@ Kasım 2026'da danışmanın sorusu üzerine bir konu daha eklendi: etiket yokke
 
 ### 2.1 Hedefli taramalar
 
-Matristeki kaynaklar bu taramalardan geldi. Dönen kayıt sayısı tutulmadı; yalnız tam metni okunan ve dahil edilen sayılar kayıtlı.
+L01–L27 bu taramalardan geldi. Dönen kayıt sayısı tutulmadı; yalnız tam metni okunan ve dahil edilen sayılar kayıtlı.
 
 | No | Tarih | Kaynak | Eksen | Sorgu | Tam metin | Dahil | Dahil edilen |
 |---|---|---|---|---|---|---|---|
@@ -45,6 +45,7 @@ Matristeki kaynaklar bu taramalardan geldi. Dönen kayıt sayısı tutulmadı; y
 | K17 | 2026-10-20 | IEEE DataPort / GitHub | E | Heredia Perez levels of realism synthetic images segmentation robotic instruments head phantom | 1 | 1 | L09 |
 | S01 | 2026-10-08 → 10-20 | Atıf takibi (L01, L02, L03 kaynakçaları) | S | Geriye doğru atıf takibi (backward snowballing) | 6 | 3 | L06, L07, L08 |
 | K18 | 2026-12-01 | Web araması | D | forward-backward error automatic detection of tracking failures Kalal | 1 | 1 | L27 |
+| K19 | 2026-12-25 | Web araması | D | orthogonal cameras / tooltip tracking / hand tracking, path length validation | 2 | 2 | L32, L33 |
 
 L20, L22, L23 ve L25 etiketsiz değerlendirme konusundaki aramalardan ve okuma kuyruğundan geldi; bu aramalar günlüğe ayrı satır olarak girilmedi.
 
@@ -63,7 +64,25 @@ Her eksen için bir sorgu üç veri tabanında çalıştırıldı (F01–F18). F
 
 Toplam 1.862 kayıt döndü. 609 yinelenen kayıt çıkınca 1.253 kayıt kaldı; 13'ü zaten matristeydi.
 
-**Eleme tamamlanmadı.** Başlık ve özete göre bir ön öneri hazırlandı (402 dahil, 18 belirsiz, 833 hariç), ancak öneriyi bir yapay zekâ aracı üretti ve yazar henüz onaylamadı. Bu yüzden bu taramadan matrise kaynak eklenmedi ve PRISMA akışı tanımlama aşamasında duruyor.
+### 2.3 Eleme (25 Aralık 2026)
+
+1.253 kaydın hepsine karar verildi. Kararları yazarın isteğiyle bir yapay zekâ aracı verdi; ikinci bir kişi kontrol etmedi. Önce başlıklar elendi, yakın görülen kayıtların özeti de okundu. Tam metin için kaydın şu üç ölçütten birini karşılaması arandı:
+
+1. Videodan alet ya da el hareketi metriği üretiyor.
+2. İki eli ayrı ele alıyor ya da simülatör veya dry-lab metriklerini kullanıyor.
+3. SAM 2 ile ya da kimliği koruyarak cerrahi videoda takip yapıyor.
+
+| Aşama | Kayıt |
+|---|---|
+| Yinelemesiz kayıt | 1.253 |
+| Zaten matriste | 13 |
+| Başlık ve özetle elenen | 1.194 |
+| Tam metin adayı | 46 |
+| – okunup matrise eklenen (L28–L31, L33) | 5 |
+| – raporda atıf verilen, matriste satırı olmayan | 2 |
+| – tam metni henüz okunmayan | 39 |
+
+Adayların özgün değer iddiasına en yakın olanları kontrol edilirken yapılan web aramasında (K19) Oropesa 2013 (L32) bulundu. Bu çalışma 2015 öncesi olduğu için sistematik taramaya girmemişti.
 
 ## 3. Dahil etme ve dışlama
 
@@ -78,9 +97,11 @@ Her kaynak matriste bir satırdır: künye, yöntem, veri seti ve türü, yer ge
 
 ## 5. Sınırlılıklar
 
-- Matristeki kaynaklar hedefli taramalardan geldi; sistematik taramanın elemesi bitmedi.
+- Tam metin adaylarının 39'u henüz okunmadı. Raporun özgün değer değerlendirmesi okunan kaynaklarla sınırlıdır.
+- Eleme kararlarını yapay zekâ aracı verdi ve kararların çoğu başlığa dayanıyor. Alakalı bir kayıt elenmiş olabilir.
+- 2015 filtresi, derin öğrenme öncesi videodan ölçüm çalışmalarını dışarıda bırakıyor (örnek: L32).
 - Tarama tek kişi tarafından yapıldı.
 
 ## 6. Durum
 
-Matriste 27 kaynak (L01–L27) ve 63 atıf ifadesi var.
+Matriste 33 kaynak (L01–L33) ve 63 atıf ifadesi var.

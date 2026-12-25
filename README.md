@@ -38,7 +38,7 @@ The pilot covers one exercise and three participants, and the tracking needs man
 | [`simnow_pilot/`](simnow_pilot) | SimNow 2 pilot: segmentation, per-hand metrics, validation, labelled frames |
 | [`drylab/`](drylab) | Dry-lab application: tracking, metrics, label validation, one-page feedback reports, comparison with the hand-tracking glove |
 | [`matlab/`](matlab) | MATLAB scripts and figures used in the report |
-| [`docs/`](docs) | Literature matrix (27 sources) and review protocol |
+| [`docs/`](docs) | Literature matrix (33 sources) and review protocol |
 | [`sekiller/`](sekiller) | Editable diagrams (Visio, draw.io) and example images |
 
 Each folder has its own README (in Turkish) that explains every file and the order in which to run them.
