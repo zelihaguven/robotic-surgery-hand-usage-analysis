@@ -2,102 +2,55 @@
 
 **Deep Learning-Based Image Segmentation for Surgeon Hand Usage Analysis in Robotic Surgery**
 
- Department of Computer Engineering, Faculty of Engineering, Bursa Uludağ University (2026–2027 Fall Semester).
-
----
+Department of Computer Engineering, Faculty of Engineering, Bursa Uludağ University (2026–2027 Fall Semester, design project).
 
 ## Overview
 
-Analyzing how a surgeon uses their hands and instruments in robotic surgery systems such as Da Vinci is important for performance assessment in surgical training. Today this assessment relies largely on observation and subjective judgment, and there is no standard, repeatable measurement method.
-
-This project develops a system that automatically extracts surgeon left/right hand and instrument usage metrics from video data recorded in Da Vinci simulation and dry-lab environments. It uses a mask-based approach built on deep learning algorithms or Segment Anything (SAM)-like segmentation models.
-
-## Objectives
-
-- Extract instrument/hand masks from simulation video frames
-- Compute the following metrics from the masks:
-  - Left-right hand usage ratio
-  - Path length
-  - Collision
-- Validate the computed metrics against the ground-truth values provided by the simulator
-- Apply the validated model to performance assessment of surgical operations performed in a dry-lab environment
-
-## Approach
+Performance assessment in robotic surgery training relies largely on observation. Objective metrics come from the robot or the simulator itself, so nothing is measured in a dry-lab box. This project measures how much each hand moves **from video only**: SAM 2 segments and tracks the left and right instruments, and path length, left/right usage ratio and contact are computed from the masks. The path length is validated in absolute terms against the da Vinci SimNow 2 simulator, and the same pipeline is then run on dry-lab recordings.
 
 ```
-Simulation / dry-lab video
-        │
-        ▼
-Preprocessing (cleaning, frame extraction)
-        │
-        ▼
-Segmentation (deep learning model or SAM-like model)
-        │
-        ▼
-Instrument / hand masks
-        │
-        ▼
-Metric extraction (usage ratio, path length, collision)
-        │
-        ▼
-Comparison with simulator ground truth (MAE, RMSE, R²)
+Video ─► frame extraction (5 fps, UI cropped) ─► SAM 2.1 tracking ─► left / right masks
+      ─► instrument tip per frame ─► path length, usage ratio, contact ─► comparison with SimNow 2
 ```
+
+## Results
+
+| Question | Result |
+|---|---|
+| Per-hand path length vs. SimNow 2 (3 participants, 6 hands) | MAE **0.085 m** (3.3 %); baseline without video 1.62 m |
+| Usage ratio vs. SimNow 2 | MAE 1.57 percentage points; only slightly better than always guessing 50 % |
+| Left/right assignment on 59 labelled SimNow 2 frames | 59/59 after manual correction, 42 % without it |
+| Effect of tracking errors if left uncorrected | path −13 to −44 %, usage ratio up to 7.8 points |
+| Dry lab, Peg Transfer (4 recordings, 15 min) | both instruments tracked in ≈85 % of frames automatically; one instrument re-tracked by hand |
+
+The pilot covers one exercise and three participants, and the tracking needs manual correction, so the results should not be generalised. There is no reference measurement in the dry lab. Labels were drawn by an AI tool, not by independent human annotators.
+
+## Repository
+
+| Folder | Contents |
+|---|---|
+| [`endovis_on_calisma/`](endovis_on_calisma) | Preliminary study on EndoVis 2017: segmentation, identity assignment, metric errors |
+| [`simsurgskill/`](simsurgskill) | Replication of one SimSurgSkill 2021 method |
+| [`simnow_veri_hazirlama/`](simnow_veri_hazirlama) | Splits SimNow 2 recordings into exercises and reads score reports with OCR |
+| [`simnow_pilot/`](simnow_pilot) | SimNow 2 pilot: segmentation, per-hand metrics, validation, labelled frames |
+| [`drylab/`](drylab) | Dry-lab application: tracking, metrics, labelled frames |
+| [`matlab/`](matlab) | MATLAB scripts and figures used in the report |
+| [`sekiller/`](sekiller) | Editable diagrams (draw.io) and example images |
+
+Each folder has its own README (in Turkish) that explains every file and the order in which to run them.
+
+## How to run
+
+The segmentation notebooks were written for Kaggle (GPU T4 × 2) and `endovis_on_calisma` for Google Colab. The first cell of every notebook lists the inputs it needs; the input is usually the output of the previous notebook. `requirements.txt` covers the scripts that run locally.
 
 ## Data
 
-- **Training and validation:** Simulation data in which usage ratio, path length and collision values are known in advance (ground truth). Real surgical data is not used for training.
-- **Application:** Video recorded during surgical operations in a dry-lab environment.
-
-Datasets are not stored in this repository.
-
-## Evaluation
-
-The extracted metrics are compared with the simulator's reference values using regression metrics:
-
-| Metric | Purpose |
-|---|---|
-| MAE | Mean absolute error between predicted and ground-truth values |
-| RMSE | Error measure that penalizes large deviations |
-| R² | Agreement between model outputs and ground truth |
-
-### Success criteria
-
-- Left-right hand usage ratio, path length and collision metrics can be computed from the segmentation outputs
-- The metrics show low error against simulator ground truth (MAE, RMSE)
-- Model outputs show high agreement with ground truth (R²)
-- Results are consistent and repeatable across different simulation scenarios
-- The model can be used for performance assessment of dry-lab surgical operations
-
-## Roadmap
-
-Progress is tracked with GitHub milestones and the project board.
-
-| Milestone | Description |
-|---|---|
-| M0 – Project Setup | Project proposal, repository, tracking and reference management setup |
-| M1 – Literature Review | Robotic surgery, image segmentation and surgical motion analysis literature |
-| M2 – Simulation Data Acquisition | Obtaining simulation video data with known ground-truth metrics |
-| M3 – Preprocessing | Video/image cleaning and frame extraction |
-| M4 – Segmentation Model Development | Selecting a deep learning or SAM-like model and setting up the training pipeline |
-| M5 – Training | Training on simulation data or fine-tuning SAM |
-| M6 – Metric Extraction | Computing usage ratio, path length and collision from masks |
-| M7 – Ground Truth Comparison | Evaluation against simulator reference values with MAE, RMSE, R² |
-| M8 – Dry-lab Application | Testing the model on dry-lab surgical operations |
-| M9 – Reporting | Final report, presentation and demo video |
-
-## Tech Stack
-
-- Python
-- Image processing and segmentation libraries (to be finalized in M4)
-
-## Status
-
-🚧 In progress: M0 – Project Setup
+Source videos and participant records are **not** in this repository. They belong to the training centre and contain personal data. The repository only holds derived tables (participant codes such as `p1042`), instrument tip positions and the labelled frames, in which no person is visible.
 
 ## Author
 
 **Zeliha Ilgın Güven**, Computer Engineering, Bursa Uludağ University
 
-## Advisor
+**Advisor:** Assoc. Prof. Dr. Murtaza Cicioğlu
 
-**Assoc. Prof. Dr. Murtaza Cicioğlu**
+AI assistance (Claude, Anthropic) was used for code, frame labelling and drafting; details are in the ethics statement of the final report.
