@@ -14,6 +14,6 @@ Kavrama modülünün Repositioning egzersizinde (p1036, p1042, p1084) sol ve sa�
 - `sonuclar/`: metrik tabloları (CSV) ve grafikler. `*_iz.csv` dosyaları her karedeki uç konumudur.
 - `etiketler/`: 60 kare ve etiketleri (`annotations.xml`, CVAT for images 1.1). Etiketleri bir yapay zekâ aracı çizdi, yazar gözle kontrol etti; bağımsız insan etiketi değildir.
 
-**Ana sonuç:** el bazlı yolun ortalama mutlak hatası 0,085 m (%3,3); videoya bakmayan baz çizgisi 1,62 m. Düzeltilmiş maskelerde sol–sağ ataması 59/59 karede doğru, düzeltme yapılmadan %42.
+**Ana sonuç:** el bazlı yolun ortalama mutlak hatası 0,085 m (%3,3); videoya bakmayan baz çizgisi 1,62 m. Düzeltilmiş maskelerde sol–sağ ataması 59/59 karede doğru, düzeltme yapılmadan %42, yalnız otomatik sağ–sol kuralıyla %67.
 
 **Çalıştırma:** notebook'lar Kaggle için yazıldı. Her birinin başında hangi girdilerin ekleneceği yazar; girdi bir önceki notebook'un çıktısıdır. Kaynak videolar repoda yok.
