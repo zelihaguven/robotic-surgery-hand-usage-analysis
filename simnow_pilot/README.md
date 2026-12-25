@@ -9,6 +9,7 @@ Kavrama modülünün Repositioning egzersizinde (p1036, p1042, p1084) sol ve sa�
 | 3 | `m5_pilot_dogrulama_v2.ipynb` | Yolu metreye çevirip SimNow 2 ile karşılaştırır (MAE, RMSE, R², Bland–Altman) | yok |
 | 4 | `m3b_etiket_kareleri.ipynb` | Etiketlenecek 60 kareyi seçer | yok |
 | 5 | `m3c_etiket_dogrulama.ipynb` | IoU, Dice, kimlik ve uç hatasını etiketli karelerde ölçer | yok |
+| 6 | `kare_hizi_duyarliligi.py` | Kare hızının ve yumuşatmanın yol hatasına etkisi | yok |
 
 - `sonuclar/`: metrik tabloları (CSV) ve grafikler. `*_iz.csv` dosyaları her karedeki uç konumudur.
 - `etiketler/`: 60 kare ve etiketleri (`annotations.xml`, CVAT for images 1.1). Etiketleri bir yapay zekâ aracı çizdi, yazar gözle kontrol etti; bağımsız insan etiketi değildir.
