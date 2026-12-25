@@ -21,7 +21,9 @@ Video ─► frame extraction (5 fps, UI cropped) ─► SAM 2.1 tracking ─►
 | Usage ratio vs. SimNow 2 | MAE 1.57 percentage points; only slightly better than always guessing 50 % |
 | Left/right assignment on 59 labelled SimNow 2 frames | 59/59 after manual correction, 42 % without it |
 | Effect of tracking errors if left uncorrected | path −13 to −44 %, usage ratio up to 7.8 points |
-| Dry lab, Peg Transfer (4 recordings, 15 min) | both instruments tracked in ≈85 % of frames automatically; one instrument re-tracked by hand |
+| Left/right assignment on 40 labelled dry-lab frames (4 Peg Transfer recordings, 15 min) | 40/40 after manual correction, 85.5 % without it |
+| Mask quality in the dry lab | precision 0.92, tip error 1.9 % of image width; Dice 0.27 because SAM 2 mostly leaves out the shaft |
+| Sensitivity to frame rate and smoothing | path MAE between 0.085 and 0.335 m; the reported setting is the best of those tried |
 
 The pilot covers one exercise and three participants, and the tracking needs manual correction, so the results should not be generalised. There is no reference measurement in the dry lab. Labels were drawn by an AI tool, not by independent human annotators.
 
@@ -33,7 +35,7 @@ The pilot covers one exercise and three participants, and the tracking needs man
 | [`simsurgskill/`](simsurgskill) | Replication of one SimSurgSkill 2021 method |
 | [`simnow_veri_hazirlama/`](simnow_veri_hazirlama) | Splits SimNow 2 recordings into exercises and reads score reports with OCR |
 | [`simnow_pilot/`](simnow_pilot) | SimNow 2 pilot: segmentation, per-hand metrics, validation, labelled frames |
-| [`drylab/`](drylab) | Dry-lab application: tracking, metrics, labelled frames |
+| [`drylab/`](drylab) | Dry-lab application: tracking, metrics, label validation, one-page feedback reports |
 | [`matlab/`](matlab) | MATLAB scripts and figures used in the report |
 | [`sekiller/`](sekiller) | Editable diagrams (draw.io) and example images |
 

@@ -12,4 +12,6 @@ SimNow 2'de doğrulanan hattı, simülatörün olmadığı dry-lab kayıtlarınd
 
 - `etiketler/`: 40 kare ve etiketleri (`annotations_drylab.xml`, CVAT for images 1.1). Etiketleri bir yapay zekâ aracı çizdi; bağımsız insan etiketi değildir.
 
+**Sonuç:** 40 etiketli karede iki alet de düzeltilmiş maskelerde %100, otomatik maskelerde %85,5 (kare sayısıyla ağırlıklı) doğru atandı. Kesinlik 0,92; uç hatası görüntü genişliğinin %1,9'u. Dice 0,27, çünkü SAM 2 gövdeyi çoğunlukla almıyor.
+
 Dry-lab'de simülatör referansı yoktur. Yol, görüntü genişliği cinsindendir ve mutlak hatası bilinmez.
