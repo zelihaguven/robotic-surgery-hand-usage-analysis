@@ -1,0 +1,7 @@
+anahtar,nokta,kullanilan_kare,kullanilan_sn,sol_yol_gw,sol_yol_px,sol_aktif_sn_0.01,sol_aktif_sn_0.02,sol_aktif_sn_0.05,sol_gorus_disi_%,sol_kopru_kare,sol_disla_kare,sag_yol_gw,sag_yol_px,sag_aktif_sn_0.01,sag_aktif_sn_0.02,sag_aktif_sn_0.05,sag_gorus_disi_%,sag_kopru_kare,sag_disla_kare,kullanim_orani_sol_%,temas_olay,temas_kare
+p1036_repositioning,uc,1685,337.0,14.085,9014.4,174.8,144.6,91.8,0.0,0,0,13.262,8487.5,155.4,127.6,78.2,0.0,0,0,51.5,1,7
+p1036_repositioning,cene,1685,337.0,13.859,8869.6,175.0,144.0,90.4,0.1,1,0,12.19,7801.5,150.4,123.2,75.0,0.0,0,0,53.2,1,7
+p1042_repositioning,uc,497,99.4,6.264,4009.1,58.2,48.4,34.2,0.0,0,5,6.317,4042.8,54.6,44.0,32.8,0.0,0,5,49.8,1,1
+p1042_repositioning,cene,497,99.4,6.186,3958.9,58.6,47.6,32.4,0.0,0,5,6.144,3932.4,54.2,44.2,32.0,0.0,0,5,50.2,1,1
+p1084_repositioning,uc,717,143.4,5.222,5013.4,82.2,66.2,36.6,0.0,0,0,5.224,5014.8,81.8,65.6,37.0,0.0,0,0,50.0,1,1
+p1084_repositioning,cene,717,143.4,5.329,5116.0,82.2,65.2,36.8,0.0,0,0,5.021,4820.5,79.8,63.8,35.4,0.0,0,0,51.5,1,1

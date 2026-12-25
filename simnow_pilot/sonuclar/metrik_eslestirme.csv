@@ -1,0 +1,8 @@
+metrik,videodan (m4_metrikler.csv),SimNow skor raporu,karşılaştırma
+Yol uzunluğu (sol),sol_yol_gw (uç) / sol_yol_cene,Cadiere forceps - Path length (m),"M5: piksel→metre katsayısı, MAE, RMSE, R², Bland–Altman"
+Yol uzunluğu (sağ),sag_yol_gw (uç) / sag_yol_cene,Fenestrated Bipolar Forceps - Path length (m),aynı
+Kullanım oranı,kullanim_orani_sol_%,Left hand controller movement (%); Cadiere yol payı,"birimsiz, doğrudan karşılaştırılır; %50 sabit tahmin baz çizgisi"
+Aktif süre (sol),sol_aktif_sn_0.02,Cadiere forceps - Duration (sn),SimNow 6 sn hassasiyetli; eşik duyarlılığı raporlanır
+Aktif süre (sağ),sag_aktif_sn_0.02,Fenestrated Bipolar Forceps - Duration (sn),aynı
+Temas,temas_olay,Instrument to instrument collisions (adet),yalnız p1084'te raporlanmış; betimsel
+Görüş dışı,sol/sag_gorus_disi_%,Out of view tool motion,bu kayıtlarda raporlanmamış; betimsel
