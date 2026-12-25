@@ -1,0 +1,14 @@
+# Dry-lab uygulaması: Peg Transfer
+
+SimNow 2'de doğrulanan hattı, simülatörün olmadığı dry-lab kayıtlarında çalıştırır. Kamerası sabit 4 kayıt kullanılır (p1018, p1039, p1042, p1086).
+
+| Sıra | Notebook | Ne yapar | GPU |
+|---|---|---|---|
+| 1 | `d1_drylab_pilot_peg_transfer.ipynb` | SAM 2.1 ile sol (Maryland Bipolar) ve sağ (Large Needle Driver) aleti takip eder | T4, ≈2 saat |
+| 2 | `d1b_p1018_sag_duzeltme.ipynb` | p1018'de halkaya kayan sağ maskeyi elle kutularla yeniden takip eder | T4, ≈20 dk |
+| 3 | `d2_drylab_metrikler.ipynb` | El bazlı yol, kullanım oranı, temas; denetim kareleri ve sıçramalar | yok |
+| 4 | `d3_drylab_etiket_dogrulama.ipynb` | 40 etiketli karede kesinlik, kapsama, Dice, kimlik ve uç hatası | yok |
+
+- `etiketler/`: 40 kare ve etiketleri (`annotations_drylab.xml`, CVAT for images 1.1). Etiketleri bir yapay zekâ aracı çizdi; bağımsız insan etiketi değildir.
+
+Dry-lab'de simülatör referansı yoktur. Yol, görüntü genişliği cinsindendir ve mutlak hatası bilinmez.
