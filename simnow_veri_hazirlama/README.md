@@ -9,8 +9,8 @@ SimNow 2 ekran kayıtlarını egzersizlere ayırır, her egzersizin sonunda gör
 | 1 | `python3 envanter.py <klasör>` | `envanter.csv`: video özellikleri, xlsx eşleşmesi |
 | 2 | `python simnow_isle.py <klasör>` | `islenmis/video/*.mp4`, `islenmis/segmentler.csv`, `islenmis/skor_ocr.csv` |
 | 3 | `python3 rapor_tablosu.py <klasör>/islenmis` | `islenmis/raporlar.csv`: rapor başına bir satır |
-| 4 | `python3 grafik_verileri.py <klasör>` | `islenmis/dogrulama.csv`, `matlab/veri/` |
-| 5 | MATLAB'da `matlab/grafikler.m` | `matlab/grafikler/`: G1–G5 (.fig, .pdf, .png) |
+| 4 | `python3 grafik_verileri.py <klasör>` | `islenmis/dogrulama.csv`, `<klasör>/matlab/veri/` (repoda `../matlab/veri/`) |
+| 5 | MATLAB'da `../matlab/grafikler.m` | `../matlab/cikti/`: G1–G5 (.fig, .pdf, .png) |
 
 `<klasör>`: videoların ve `simnow-skorlari.xlsx`'in bulunduğu klasör.
 
