@@ -8,6 +8,7 @@ SimNow 2'de doğrulanan hattı, simülatörün olmadığı dry-lab kayıtlarınd
 | 2 | `d1b_p1018_sag_duzeltme.ipynb` | p1018'de halkaya kayan sağ maskeyi elle kutularla yeniden takip eder | T4, ≈20 dk |
 | 3 | `d2_drylab_metrikler.ipynb` | El bazlı yol, kullanım oranı, temas; denetim kareleri ve sıçramalar | yok |
 | 4 | `d3_drylab_etiket_dogrulama.ipynb` | 40 etiketli karede kesinlik, kapsama, Dice, kimlik ve uç hatası | yok |
+| 5 | `d4_geri_bildirim_raporu.ipynb` | Kayıt başına bir sayfalık el bazlı geri bildirim raporu (PDF) | yok |
 
 - `etiketler/`: 40 kare ve etiketleri (`annotations_drylab.xml`, CVAT for images 1.1). Etiketleri bir yapay zekâ aracı çizdi; bağımsız insan etiketi değildir.
 
