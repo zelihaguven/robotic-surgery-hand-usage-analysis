@@ -16,4 +16,4 @@ Kavrama modülünün Repositioning egzersizinde (p1036, p1042, p1084) sol ve sa�
 
 **Ana sonuç:** el bazlı yolun ortalama mutlak hatası 0,085 m (%3,3); videoya bakmayan baz çizgisi 1,62 m. Düzeltilmiş maskelerde sol–sağ ataması 59/59 karede doğru, düzeltme yapılmadan %42, yalnız otomatik sağ–sol kuralıyla %67.
 
-**Çalıştırma:** notebook'lar Kaggle için yazıldı. Her birinin başında hangi girdilerin ekleneceği yazar; girdi bir önceki notebook'un çıktısıdır. Kaynak videolar repoda yok.
+**Çalıştırma:** notebook'lar Kaggle için yazıldı ve çıktılarıyla birlikte duruyor. Görseller yer kazanmak için küçültüldü. Kaggle, M3'ün indirilen dosyasını 50 MB'ta kestiği için 10. bölümün görselleri aynı çalıştırmanın çıktı klasöründen eklendi, son özet hücresinin çıktısı eksik. Her birinin başında hangi girdilerin ekleneceği yazar; girdi bir önceki notebook'un çıktısıdır. Kaynak videolar repoda yok.

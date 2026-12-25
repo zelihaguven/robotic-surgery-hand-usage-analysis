@@ -12,6 +12,8 @@ SimNow 2 ekran kayıtlarını egzersizlere ayırır, her egzersizin sonunda gör
 | 4 | `python3 grafik_verileri.py <klasör>` | `islenmis/dogrulama.csv`, `<klasör>/matlab/veri/` (repoda `../matlab/veri/`) |
 | 5 | MATLAB'da `../matlab/grafikler.m` | `../matlab/cikti/`: G1–G5 (.fig, .pdf, .png) |
 
+`simnow_veri_anlama.ipynb`: iki tabloya ilk bakış (alet yolu ile sol el payının ilişkisi, sabit kameralı egzersizler). Çıktılarıyla duruyor.
+
 `<klasör>`: videoların ve `simnow-skorlari.xlsx`'in bulunduğu klasör.
 
 ## Gereksinimler

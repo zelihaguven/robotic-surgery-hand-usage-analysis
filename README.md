@@ -45,7 +45,7 @@ Each folder has its own README (in Turkish) that explains every file and the ord
 
 ## How to run
 
-The segmentation notebooks were written for Kaggle (GPU T4 × 2) and `endovis_on_calisma` for Google Colab. The first cell of every notebook lists the inputs it needs; the input is usually the output of the previous notebook. `requirements.txt` covers the scripts that run locally.
+The segmentation notebooks were written for Kaggle (GPU T4 × 2) and `endovis_on_calisma` for Google Colab. All notebooks are stored with their outputs, so the results can be read here without running anything. The first cell of every notebook lists the inputs it needs; the input is usually the output of the previous notebook. `requirements.txt` covers the scripts that run locally.
 
 ## Data
 
